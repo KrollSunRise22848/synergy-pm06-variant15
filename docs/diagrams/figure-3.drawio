@@ -1,0 +1,50 @@
+<mxfile host="app.diagrams.net" agent="Codex">
+  <diagram id="pm06-3" name="Рисунок 3">
+    <mxGraphModel dx="1875" dy="1190" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=29;fontStyle=0;align=center;verticalAlign=middle;strokeWidth=1;" value="&lt;div&gt;Управляющие&lt;br&gt;SLA, повторные проблемы, план обновлений&lt;br&gt;Доступность&lt;/div&gt;" vertex="1">
+          <mxGeometry height="215" width="1090" x="255" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=29;fontStyle=0;align=center;verticalAlign=middle;strokeWidth=1;" value="&lt;div&gt;Основные&lt;br&gt;Регистрация, обработка, восстановление доступа&lt;br&gt;Обновление, восстановление данных&lt;/div&gt;" vertex="1">
+          <mxGeometry height="215" width="1090" x="255" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=29;fontStyle=0;align=center;verticalAlign=middle;strokeWidth=1;" value="&lt;div&gt;Вспомогательные&lt;br&gt;Резервирование, консультация, тестирование&lt;br&gt;Инструкции, учётные записи&lt;/div&gt;" vertex="1">
+          <mxGeometry height="215" width="1090" x="255" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;endArrow=classic;endFill=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="635" y="260" as="sourcePoint" />
+            <mxPoint x="635" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l0" parent="1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=0;" value="регулируют" vertex="1">
+          <mxGeometry height="32" width="132" x="495" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;endArrow=classic;endFill=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1396" y="153" />
+              <mxPoint x="1396" y="758" />
+            </Array>
+            <mxPoint x="1342" y="153" as="sourcePoint" />
+            <mxPoint x="1342" y="758" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l1" parent="1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=0;" value="регулируют" vertex="1">
+          <mxGeometry height="32" width="132" x="1404" y="423" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;endArrow=classic;endFill=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="955" y="645" as="sourcePoint" />
+            <mxPoint x="955" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l2" parent="1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=0;" value="поддерживают" vertex="1">
+          <mxGeometry height="32" width="165" x="961" y="590" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

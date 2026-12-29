@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="Codex">
+  <diagram id="pm06-4" name="Рисунок 4">
+    <mxGraphModel dx="1875" dy="1190" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=30;fontStyle=0;align=center;verticalAlign=middle;strokeWidth=1;" value="&lt;div&gt;Зарегистрирован&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="300" x="55" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=30;fontStyle=0;align=center;verticalAlign=middle;strokeWidth=1;" value="&lt;div&gt;В работе&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="300" x="455" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=30;fontStyle=0;align=center;verticalAlign=middle;strokeWidth=1;" value="&lt;div&gt;Проверка&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="300" x="855" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=30;fontStyle=0;align=center;verticalAlign=middle;strokeWidth=1;" value="&lt;div&gt;Закрыт&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="290" x="1255" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=28;fontStyle=0;align=center;verticalAlign=middle;strokeWidth=1;" value="&lt;div&gt;Повторно открыт&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="300" x="855" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;endArrow=classic;endFill=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="355" y="375" as="sourcePoint" />
+            <mxPoint x="455" y="375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;endArrow=classic;endFill=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="755" y="375" as="sourcePoint" />
+            <mxPoint x="855" y="375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;endArrow=classic;endFill=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1155" y="375" as="sourcePoint" />
+            <mxPoint x="1255" y="375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l2" parent="1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=0;" value="успех" vertex="1">
+          <mxGeometry height="32" width="80" x="1165" y="339" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;endArrow=classic;endFill=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1005" y="450" as="sourcePoint" />
+            <mxPoint x="1005" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l3" parent="1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=0;" value="неуспех" vertex="1">
+          <mxGeometry height="32" width="95" x="1006" y="516" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;endArrow=classic;endFill=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="605" y="710" />
+            </Array>
+            <mxPoint x="855" y="710" as="sourcePoint" />
+            <mxPoint x="605" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l4" parent="1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=0;" value="снова в работе" vertex="1">
+          <mxGeometry height="32" width="167" x="616" y="674" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
